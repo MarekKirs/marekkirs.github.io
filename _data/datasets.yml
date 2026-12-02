@@ -11,7 +11,13 @@
   code_file: ""
   notes: "Manuscript currently under review; code repository is public in advance of publication."
 
-
+- title: "Beyond Enterococci: Tracing Sewage Impacts in a Tropical Freshwater Stream Using Multiple Fecal Indicators, MST Markers, and Viral Pathogens"
+  authors: "Kirs M, Anzarut K, Rong K, Harwood VJ"
+  venue: "Journal of Water and Health"
+  doi_url: ""
+  raw_data_file: "/assets/data/Kahaluu/Kahaluu-rawdata.xlsx"
+  code_file: ""
+  notes: "Manuscript currently under review, supporting data provided"
 
 - title: "Integrating microbial source tracking with fecal indicator bacteria monitoring improves water quality assessment in tropical island watersheds"
   authors: "Jabin NJ, Scanlan T, Solaita P, Kirs M"
